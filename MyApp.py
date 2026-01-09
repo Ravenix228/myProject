@@ -166,5 +166,7 @@ def delete_contact(contact_id):
         flash('Контакт удален')
 
     return redirect(url_for('contacts'))
+#коммит на второй ветке
+
 
 
